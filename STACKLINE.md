@@ -5,8 +5,8 @@ Independent Stackline maintenance of `debug@4.4.3`. Original authors, licenses, 
 ## Install and migrate
 
 ```sh
-npm install @stackline/debug@1.0.5
-npm install debug@npm:@stackline/debug@1.0.5
+npm install @stackline/debug@1.0.6
+npm install debug@npm:@stackline/debug@1.0.6
 ```
 
 The second form retains the historical dependency key and imports. The release version is independent from the upstream API version. Embedded upstream version strings stay unchanged unless a documented source rebuild requires otherwise.
